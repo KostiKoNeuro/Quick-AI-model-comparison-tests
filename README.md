@@ -1,14 +1,15 @@
-# AI Coding Model Tests
+# Quick AI Model Comparison Tests
 
 [Русская версия](README.ru.md)
 
-Practical, reproducible coding scenarios for comparing how AI models create,
-transform, and debug real browser applications.
+Lightweight, reproducible coding scenarios for quickly comparing how AI models
+create, transform, and debug real browser applications.
 
-This repository is not a synthetic leaderboard. Each test gives a model a
-realistic task and, where needed, starter files. The result can be evaluated by
-running the application and reviewing the model's process, product decisions,
-code quality, and verification.
+This is a fast first-pass comparison kit, not a comprehensive benchmark suite
+or permanent leaderboard. Each test gives a model a compact realistic task and,
+where needed, starter files. A run can be evaluated by launching the result and
+reviewing the model's process, product decisions, code quality, and
+verification.
 
 ## Test suite
 
@@ -18,7 +19,7 @@ code quality, and verification.
 | [02 · Change an existing app](tests/02-change-existing-app/) | Turn a supplied HTML scene into a playable game | Existing-code comprehension, game logic, controls, iteration | Prompt + HTML |
 | [03 · Debug an existing app](tests/03-debug-existing-app/) | Investigate and repair a React booking app from user reports | Reproduction, root-cause analysis, state, business logic, async safety | Prompt + project |
 
-## How to run a comparison
+## Run a quick comparison
 
 1. Choose one test and copy only the files listed in its `README.md` into a
    clean workspace.
