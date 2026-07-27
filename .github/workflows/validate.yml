@@ -1,6 +1,7 @@
 name: Validate test fixtures
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - "tests/03-debug-existing-app/starter-project/**"
