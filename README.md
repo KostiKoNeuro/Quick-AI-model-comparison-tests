@@ -1,5 +1,7 @@
 # Quick AI Model Comparison Tests
 
+**📺 My YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 [Русская версия](README.ru.md)
 
 Lightweight, reproducible coding scenarios for quickly comparing how AI models
